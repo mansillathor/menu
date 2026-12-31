@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menú de juegos</title>
+<meta name="description" content="Forge 9, Moja el churro y La rosca de Fermín: juegos para el móvil y el ordenador.">
+<meta name="theme-color" content="#ffeed8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e8432e'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Fredoka; font-weight: 600; src: url(letra/fredoka-latin-600-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Fredoka; font-weight: 700; src: url(letra/fredoka-latin-700-normal.woff2) format('woff2'); font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; font: 600 1rem/1.4 Fredoka, ui-rounded, sans-serif; color: #4a2418; background: linear-gradient(#ffeed8, #ffc9a3) fixed; }
+header { padding: max(2rem, env(safe-area-inset-top)) 1rem 1.5rem; text-align: center; }
+h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); font-weight: 700; line-height: 1.1; color: #c93420; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 270px)); justify-content: center; gap: 1.25rem; padding: 0 1rem 3rem; }
+.ficha { display: flex; flex-direction: column; overflow: hidden; border-radius: 24px; background: #fff6e8; color: inherit; text-decoration: none; box-shadow: 0 5px 0 #dd9a6c; transition: transform .15s, box-shadow .15s; }
+a.ficha:hover { transform: translateY(-4px); box-shadow: 0 9px 0 #dd9a6c; }
+a.ficha:active { transform: translateY(3px); box-shadow: 0 2px 0 #dd9a6c; }
+a.ficha:focus-visible { outline: 4px solid #2563c9; outline-offset: 3px; }
+.ficha img { display: block; width: 100%; aspect-ratio: 9 / 16; height: auto; object-fit: cover; }
+.datos { display: flex; flex: 1; flex-direction: column; gap: .35rem; padding: 1rem; }
+h2 { font-size: 1.3rem; line-height: 1.2; font-weight: 700; }
+p { flex: 1; font-size: .95rem; color: #7a4629; }
+.jugar { margin-top: .5rem; padding: .6rem; border-radius: 14px; background: #ffd24a; text-align: center; font-size: 1.1rem; font-weight: 700; color: #4a2418; }
+.pronto img { filter: saturate(.55) opacity(.75); }
+.pronto .jugar { background: #eadccb; color: #6b4a38; }
+@media (max-width: 559px) {
+  main { grid-template-columns: minmax(0, 460px); }
+  .ficha { flex-direction: row; }
+  .ficha img { width: 38%; align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .ficha { transition: none; } }
+</style>
+</head>
+<body>
+<header><h1>Menú de juegos</h1></header>
+<main>
+  <a class="ficha" href="https://mansillathor.github.io/moja-el-churro-v2/">
+    <img src="img/moja-el-churro-v2.jpg" alt="" width="540" height="960">
+    <div class="datos"><h2>Moja el churro v2</h2><p>Fermín Porras defiende su churrería. Dibujos y música actuales.</p><span class="jugar">Jugar</span></div>
+  </a>
+  <a class="ficha" href="https://mansillathor.github.io/moja-el-churro/">
+    <img src="img/moja-el-churro.jpg" alt="" width="540" height="960">
+    <div class="datos"><h2>Moja el churro</h2><p>La versión original, con estética retro.</p><span class="jugar">Jugar</span></div>
+  </a>
+  <a class="ficha" href="https://mansillathor.github.io/forge-9/">
+    <img src="img/forge-9.jpg" alt="" width="540" height="960">
+    <div class="datos"><h2>Forge 9</h2><p>Defiende la forja: oleadas, jefes y mejoras.</p><span class="jugar">Jugar</span></div>
+  </a>
+  <div class="ficha pronto">
+    <img src="img/la-rosca-de-fermin.jpg" alt="" width="540" height="960">
+    <div class="datos"><h2>La rosca de Fermín</h2><p>Haz crecer el churro y mójalo antes de que se enrede.</p><span class="jugar">Próximamente</span></div>
+  </div>
+</main>
+</body>
+</html>
